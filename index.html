@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Ajeet Yadav | Data Analyst & Frontend Developer</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">
+        <h1><span class="logo-icon">◎</span> Ajeet Yadav</h1>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#" class="nav-link theme-toggle" id="themeToggle" title="Toggle Dark Mode"><i class="fas fa-moon"></i></a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero" data-scroll>
+    <div class="stars"></div>
+    <div class="hero-content">
+      <h1 class="hero-title" data-text="Ajeet Yadav">Ajeet Yadav</h1>
+      <p class="hero-subtitle">Data Analyst & Frontend Developer | Building Data-Driven Solutions</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary btn-large">View My Work</a>
+        <a href="#contact" class="btn btn-secondary btn-large">Get In Touch</a>
+      </div>
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </div>
+    <div class="hero-background"></div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about" data-scroll>
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p class="animate-text">I'm a results-driven Data Analyst and Frontend Developer with expertise in Python, SQL, and modern web technologies. Currently pursuing a Master's in Computer Science at FS University, I combine analytical skills with creative problem-solving.</p>
+          <p class="animate-text">My passion lies in transforming raw data into actionable insights and building intuitive web applications. I excel in data visualization using Power BI and Tableau, while also creating responsive web solutions with HTML5, CSS3, and JavaScript. I'm committed to delivering impactful business solutions and staying updated with industry trends.</p>
+          
+          <div class="stats-container">
+            <div class="stat-item">
+              <h3 class="stat-number" data-value="15">0</h3>
+              <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number" data-value="20">0</h3>
+              <p class="stat-label">Skills Mastered</p>
+            </div>
+            <div class="stat-item">
+              <h3 class="stat-number" data-value="5">0</h3>
+              <p class="stat-label">Months Experience</p>
+            </div>
+          </div>
+        </div>
+        <div class="skills">
+          <h3>Technical Skills</h3>
+          <div class="skills-grid" id="skillsGrid">
+            <!-- Skills loaded dynamically from JavaScript -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Education Section -->
+      <div class="education-section">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid">
+          <div class="education-card">
+            <h3>Master of Science in Computer Science</h3>
+            <p class="education-school">FS University, Uttar Pradesh, India</p>
+            <p class="education-details">CGPA: 8.00 | September 2024 - August 2026</p>
+          </div>
+          <div class="education-card">
+            <h3>Bachelor of Science in Mathematics</h3>
+            <p class="education-school">FS University, Uttar Pradesh, India</p>
+            <p class="education-details">CGPA: 8.12 | August 2021 - June 2024</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects" data-scroll>
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="data">Data Analysis</button>
+      </div>
+      <div id="projects-container" class="projects-grid">
+        <!-- Projects loaded dynamically from JavaScript -->
+        <p class="loading"><i class="fas fa-spinner fa-spin"></i> Loading projects...</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact" data-scroll>
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p><i class="fas fa-envelope"></i> Email: ajstark800@gmail.com</p>
+          <p><i class="fas fa-phone"></i> Phone: +91-9258245718</p>
+          <p><i class="fas fa-map-marker-alt"></i> Location: Uttar Pradesh, India</p>
+          <div class="social-links">
+            <a href="https://github.com" title="GitHub" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" title="LinkedIn" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com" title="Twitter" class="social-link" target="_blank"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" name="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+          <div id="form-message" class="form-message"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+   
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Ajeet Yadav. All rights reserved.</p>
+      <p>Built with Node.js, Express & Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
