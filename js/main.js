@@ -47,10 +47,10 @@ const projects = [
   },
   {
     id: 4,
-    title: 'Personal Portfolio Website',
+    title: 'My first Client project GYM Website',
     description: 'Modern, responsive portfolio website showcasing projects and skills with smooth animations.',
-    image: 'https://via.placeholder.com/300x200?text=Portfolio+Website',
-    link: '#',
+    image: 'https://via.placeholder.com/300x200?text=My_first_clint_website',
+    link: 'https://ajeet2003.github.io/Cardio_crush_gym/',
     technologies: ['HTML5', 'CSS3', 'JavaScript'],
     category: 'web'
   },
